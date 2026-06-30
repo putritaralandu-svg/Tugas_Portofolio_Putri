@@ -1,0 +1,19 @@
+/* Styling halaman skills */
+.skills-list {
+  list-style: none;
+  padding: 0;
+}
+
+.skills-list li {
+  background: #fff;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+.skills-list li span {
+  float: right;
+  color: #28a745;
+  font-weight: bold;
+}

@@ -1,0 +1,7 @@
+from flask import Blueprint
+
+# Membuat blueprint untuk modul profil
+profil_bp = Blueprint("profil", __name__)
+
+# Import routes dari profil.py
+from . import profil

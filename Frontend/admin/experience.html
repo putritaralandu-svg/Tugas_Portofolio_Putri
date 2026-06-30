@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin - Pengalaman</title>
+  <link rel="stylesheet" href="css/experience.css">
+</head>
+<body>
+  <h2>Kelola Pengalaman</h2>
+  <form id="experience-form">
+    <input type="text" name="title" placeholder="Judul" required>
+    <input type="text" name="company" placeholder="Perusahaan" required>
+    <input type="date" name="start_date" required>
+    <input type="date" name="end_date" required>
+    <textarea name="description" placeholder="Deskripsi"></textarea>
+    <button type="submit">Tambah</button>
+  </form>
+  <div id="experience-list" class="experience-container"></div>
+  <script src="js/experience.js"></script>
+</body>
+</html>
+

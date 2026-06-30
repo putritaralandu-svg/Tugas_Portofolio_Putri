@@ -1,0 +1,18 @@
+/* Styling halaman pengalaman */
+.experience-container {
+  max-width: 800px;
+  margin: auto;
+}
+
+.experience-card {
+  background: #fff;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+.experience-card h4 {
+  margin: 0;
+  color: #007bff;
+}

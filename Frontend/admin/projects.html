@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin - Proyek</title>
+  <link rel="stylesheet" href="css/projects.css">
+</head>
+<body>
+  <h2>Kelola Proyek</h2>
+  <form id="projects-form">
+    <input type="text" name="title" placeholder="Judul Proyek" required>
+    <textarea name="description" placeholder="Deskripsi"></textarea>
+    <input type="url" name="link" placeholder="Link Proyek">
+    <input type="text" name="image_url" placeholder="URL Gambar">
+    <button type="submit">Tambah</button>
+  </form>
+  <div id="projects-list" class="projects-container"></div>
+  <script src="js/projects.js"></script>
+</body>
+</html>
